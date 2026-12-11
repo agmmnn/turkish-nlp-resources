@@ -137,6 +137,7 @@ Turkish NLP (Türkçe Doğal Dil İşleme) Tools, Libraries, Models, Datasets, a
 - [TrTokenizer](https://github.com/apdullahyayik/TrTokenizer) (Python) : Sentence and word tokenizers.
 - [snnclsr/NER](https://github.com/snnclsr/ner) (Python) : Named Entity Recognition system.
 - [Katip](https://github.com/fikrifirat/katip) (Python/JS) : On-device PII detection and masking for Turkish legal documents (PDF, scans, Word, UYAP UDF), with small Turkish NER models.
+- [turkce-kit](https://github.com/CoshkaX/turkce-kit) (Python/TypeScript) : Lemmatizer, deasciifier, KVKK PII masking, syllabification and suffix generation, with a CLI for CSV/JSONL/Parquet datasets.
 - [Helsinki-NLP Translation](https://huggingface.co/Helsinki-NLP/opus-mt-tc-big-en-tr) : Neural machine translation (EN-TR).
 
 <div align="right">
