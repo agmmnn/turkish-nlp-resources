@@ -45,6 +45,7 @@ Turkish NLP (Türkçe Doğal Dil İşleme) Tools, Libraries, Models, Datasets, a
 
 - [Mecellem](https://huggingface.co/collections/newmindai/mecellem-models) : Specialized ModernBERT-based models for the Turkish legal domain. [arxiv](https://arxiv.org/abs/2601.16018)
 - [Hati Glint SQL](https://huggingface.co/runelab-ai/Hati-Glint-SQL-9B-v1) : Turkish/English text-to-SQL model by RuneLab, fine-tuned from Qwen3.5-9B. [model page](https://runelab.ai/models/hati-glint-sql)
+- [Karar-4B](https://huggingface.co/eschatialabs/Karar-4B) : 4B Turkish decision model from the JevAlt family that gives a calibrated probability for each answer option and runs on a CPU in about 3 GB of RAM. [code](https://github.com/mertkayacs/jevalt)
 
 ### LLM Integrations (MCP Servers)
 
