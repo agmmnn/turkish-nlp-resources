@@ -47,6 +47,12 @@ Turkish NLP (Türkçe Doğal Dil İşleme) Tools, Libraries, Models, Datasets, a
 - [Hati Glint SQL](https://huggingface.co/runelab-ai/Hati-Glint-SQL-9B-v1) : Turkish/English text-to-SQL model by RuneLab, fine-tuned from Qwen3.5-9B. [model page](https://runelab.ai/models/hati-glint-sql)
 - [Karar-4B](https://huggingface.co/eschatialabs/Karar-4B) : 4B Turkish decision model from the JevAlt family that gives a calibrated probability for each answer option and runs on a CPU in about 3 GB of RAM. [code](https://github.com/mertkayacs/jevalt)
 
+### Speech Synthesis (TTS)
+
+> _Text-to-speech models for Turkish._
+
+- [drama-3-tr](https://github.com/kasparovabi/drama-3-tr) : Fish Audio Drama 3 (35B MoE text-to-speech) in Turkish on one 16 GB GPU, using a distilled 32-expert speaker; supports voice cloning from a reference clip and inline directions such as `[fısıldayarak]`. [weights](https://huggingface.co/kasparovabi/drama-3-tr-speaker), [demo](https://huggingface.co/spaces/kasparovabi/drama-3-tr-speaker)
+
 ### LLM Integrations (MCP Servers)
 
 > _Model Context Protocol (MCP) servers enabling AI agents to interact with Turkish data sources._
