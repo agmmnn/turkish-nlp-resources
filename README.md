@@ -100,6 +100,7 @@ Turkish NLP (Türkçe Doğal Dil İşleme) Tools, Libraries, Models, Datasets, a
 - [TR-MMLU](https://github.com/NovusResearch/TR-MMLU) : Evaluation framework with 6,200 Turkish-specific multiple-choice questions.
 - [TrGLUE](https://github.com/turkish-nlp-suite/TrGLUE) : Turkish-native corpora curated for GLUE-style evaluations.
 - [KVKK-Bench](https://huggingface.co/spaces/f1k/kvkk-bench) : Leaderboard for personal-data detection and masking in Turkish documents (court prose, forms, scans, photos).
+- [Wold Türkçe Sınavı](https://wold.cloud/turkce-yapay-zeka-sinavi) : 85 short Turkish questions (suffixes, spelling, idioms, alphabetical order, syllabic verse) run on 4 open models, with all raw answers in [JSON](https://wold.cloud/turkce-sinavi.json).
 
 <div align="right">
     <b><a href="#contents">↥ Back To Top</a></b>
